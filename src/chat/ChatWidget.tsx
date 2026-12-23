@@ -249,7 +249,7 @@ export function ChatWidget() {
             aria-label="Site assistant"
             onKeyDown={onPanelKey}
             {...motionProps}
-            className={`fixed inset-0 z-[70] flex flex-col overflow-hidden bg-light-navy text-light-slate shadow-2xl sm:inset-auto sm:h-[560px] sm:max-h-[calc(100vh-8rem)] sm:w-[380px] sm:rounded-2xl sm:border sm:border-navy-border ${tone.panel}`}
+            className={`fixed inset-0 z-[70] flex flex-col overflow-hidden bg-light-navy text-light-slate shadow-2xl sm:inset-auto sm:h-[560px] sm:max-h-[calc(100dvh-8rem)] sm:w-[380px] sm:rounded-2xl sm:border sm:border-navy-border ${tone.panel}`}
           >
             <header className="flex items-center justify-between gap-2 border-b border-navy-border px-4 py-3">
               <div className="flex min-w-0 items-center gap-2.5">

@@ -248,7 +248,7 @@ export function WhisperPlaygroundPage() {
             </p>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <Link
               to="/products/whisperflow"
               className="inline-flex items-center gap-1.5 rounded-xl border border-navy-border bg-light-navy px-3.5 py-2 text-xs font-medium text-white hover:border-green/40 hover:text-green transition-all"
@@ -411,10 +411,10 @@ export function WhisperPlaygroundPage() {
               </label>
 
               {uploadedFile && (
-                <div className="flex items-center justify-between rounded-xl border border-navy-border bg-navy p-3 text-xs">
-                  <div className="flex items-center gap-2">
-                    <Volume2 className="h-4 w-4 text-green" />
-                    <span className="font-semibold text-white truncate max-w-xs">{uploadedFile.name}</span>
+                <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-navy-border bg-navy p-3 text-xs">
+                  <div className="flex min-w-0 flex-1 items-center gap-2">
+                    <Volume2 className="h-4 w-4 shrink-0 text-green" />
+                    <span className="min-w-0 truncate font-semibold text-white">{uploadedFile.name}</span>
                   </div>
                   <button
                     type="button"

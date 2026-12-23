@@ -213,7 +213,7 @@ export function WhisperDocsPage() {
           </p>
 
           {/* Parameters Table */}
-          <div className="overflow-x-auto rounded-2xl border border-navy-border bg-navy/80">
+          <div className="max-w-full overflow-x-auto rounded-2xl border border-navy-border bg-navy/80">
             <table className="w-full text-left text-xs">
               <thead className="border-b border-navy-border bg-light-navy/80 text-white font-semibold">
                 <tr>
@@ -242,7 +242,7 @@ export function WhisperDocsPage() {
               <span className="text-xs font-semibold text-slate uppercase">Sample Request</span>
               <CopyButton text={SAMPLES.transcribe[lang]} label="Copy Code" />
             </div>
-            <pre className="overflow-x-auto rounded-2xl border border-navy-border bg-navy p-5 font-mono text-xs text-light-slate leading-relaxed">
+            <pre className="max-w-full overflow-x-auto rounded-2xl border border-navy-border bg-navy p-5 font-mono text-xs text-light-slate leading-relaxed">
               {SAMPLES.transcribe[lang]}
             </pre>
           </div>
@@ -250,7 +250,7 @@ export function WhisperDocsPage() {
           {/* Response Preview */}
           <div className="space-y-2">
             <span className="text-xs font-semibold text-slate uppercase">Response (200 OK)</span>
-            <pre className="overflow-x-auto rounded-2xl border border-navy-border bg-navy/80 p-5 font-mono text-xs text-green leading-relaxed">
+            <pre className="max-w-full overflow-x-auto rounded-2xl border border-navy-border bg-navy/80 p-5 font-mono text-xs text-green leading-relaxed">
 {`{
   "text": "point 1 server stays at home point 2 keyboard is for android"
 }`}
@@ -279,7 +279,7 @@ export function WhisperDocsPage() {
           </p>
 
           {/* Parameters Table */}
-          <div className="overflow-x-auto rounded-2xl border border-navy-border bg-navy/80">
+          <div className="max-w-full overflow-x-auto rounded-2xl border border-navy-border bg-navy/80">
             <table className="w-full text-left text-xs">
               <thead className="border-b border-navy-border bg-light-navy/80 text-white font-semibold">
                 <tr>
@@ -324,7 +324,7 @@ export function WhisperDocsPage() {
               <span className="text-xs font-semibold text-slate uppercase">Sample Request</span>
               <CopyButton text={SAMPLES.format[lang]} label="Copy Code" />
             </div>
-            <pre className="overflow-x-auto rounded-2xl border border-navy-border bg-navy p-5 font-mono text-xs text-light-slate leading-relaxed">
+            <pre className="max-w-full overflow-x-auto rounded-2xl border border-navy-border bg-navy p-5 font-mono text-xs text-light-slate leading-relaxed">
               {SAMPLES.format[lang]}
             </pre>
           </div>
@@ -332,7 +332,7 @@ export function WhisperDocsPage() {
           {/* Response Preview */}
           <div className="space-y-2">
             <span className="text-xs font-semibold text-slate uppercase">Response (200 OK)</span>
-            <pre className="overflow-x-auto rounded-2xl border border-navy-border bg-navy/80 p-5 font-mono text-xs text-green leading-relaxed">
+            <pre className="max-w-full overflow-x-auto rounded-2xl border border-navy-border bg-navy/80 p-5 font-mono text-xs text-green leading-relaxed">
 {`{
   "text": "1. Server stays at home.\\n2. Keyboard is for Android."
 }`}
@@ -365,7 +365,7 @@ export function WhisperDocsPage() {
               <span className="text-xs font-semibold text-slate uppercase">Poll Request</span>
               <CopyButton text={SAMPLES.job[lang]} label="Copy Code" />
             </div>
-            <pre className="overflow-x-auto rounded-2xl border border-navy-border bg-navy p-5 font-mono text-xs text-light-slate leading-relaxed">
+            <pre className="max-w-full overflow-x-auto rounded-2xl border border-navy-border bg-navy p-5 font-mono text-xs text-light-slate leading-relaxed">
               {SAMPLES.job[lang]}
             </pre>
           </div>
@@ -374,7 +374,7 @@ export function WhisperDocsPage() {
         {/* HTTP Status Reference */}
         <section className="space-y-4 pt-8 border-t border-navy-border">
           <h3 className="text-xl font-bold text-white">HTTP Status Codes Reference</h3>
-          <div className="overflow-x-auto rounded-2xl border border-navy-border bg-navy/80">
+          <div className="max-w-full overflow-x-auto rounded-2xl border border-navy-border bg-navy/80">
             <table className="w-full text-left text-xs">
               <thead className="border-b border-navy-border bg-light-navy/80 text-white font-semibold">
                 <tr>

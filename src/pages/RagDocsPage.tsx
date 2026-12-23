@@ -159,7 +159,7 @@ export function RagDocsPage() {
           <p className="text-sm text-slate">
             Each line is <code className="font-mono text-green">{'{"type": "…", "data": {…}}'}</code>. Ignore types you do not know.
           </p>
-          <div className="overflow-x-auto rounded-2xl border border-navy-border">
+          <div className="max-w-full overflow-x-auto rounded-2xl border border-navy-border">
             <table className="w-full text-left text-xs">
               <thead className="border-b border-navy-border bg-light-navy text-white">
                 <tr>
@@ -187,7 +187,7 @@ export function RagDocsPage() {
             Errors before the stream starts come back as JSON: <code className="font-mono text-green">{'{"detail": "…", "code": "…"}'}</code>.
             Errors after it starts arrive as an <code className="font-mono text-green">error</code> event.
           </p>
-          <div className="overflow-x-auto rounded-2xl border border-navy-border">
+          <div className="max-w-full overflow-x-auto rounded-2xl border border-navy-border">
             <table className="w-full text-left text-xs">
               <tbody className="divide-y divide-navy-border text-slate">
                 {ERRORS.map(([code, meaning]) => (
@@ -231,7 +231,7 @@ function Endpoint({
       </div>
       <p className="text-sm leading-relaxed text-slate">{body}</p>
       {fields.length > 0 && (
-        <div className="overflow-x-auto rounded-2xl border border-navy-border">
+        <div className="max-w-full overflow-x-auto rounded-2xl border border-navy-border">
           <table className="w-full text-left text-xs">
             <thead className="border-b border-navy-border bg-light-navy text-white">
               <tr>
@@ -258,9 +258,9 @@ function Endpoint({
         <span className="text-xs font-semibold uppercase text-slate">Sample request</span>
         <CopyButton text={sample} label="Copy" />
       </div>
-      <pre className="overflow-x-auto rounded-2xl border border-navy-border bg-navy p-5 font-mono text-xs leading-relaxed text-light-slate">{sample}</pre>
+      <pre className="max-w-full overflow-x-auto rounded-2xl border border-navy-border bg-navy p-5 font-mono text-xs leading-relaxed text-light-slate">{sample}</pre>
       <span className="text-xs font-semibold uppercase text-slate">Response</span>
-      <pre className="overflow-x-auto rounded-2xl border border-navy-border bg-navy p-5 font-mono text-xs leading-relaxed text-green">{response}</pre>
+      <pre className="max-w-full overflow-x-auto rounded-2xl border border-navy-border bg-navy p-5 font-mono text-xs leading-relaxed text-green">{response}</pre>
     </section>
   )
 }

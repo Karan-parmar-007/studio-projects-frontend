@@ -696,7 +696,7 @@ function UploadsTable({
     return <div className="rounded-2xl border border-navy-border bg-navy/40 p-6 text-center text-xs text-slate">No user documents right now.</div>
   }
   return (
-    <div className="overflow-x-auto rounded-2xl border border-navy-border">
+    <div className="max-w-full overflow-x-auto rounded-2xl border border-navy-border">
       <table className="w-full min-w-[640px] text-left text-xs">
         <thead className="bg-navy/60 text-[11px] uppercase tracking-wider text-slate">
           <tr>
