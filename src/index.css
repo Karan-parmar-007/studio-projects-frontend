@@ -15,6 +15,15 @@
   --color-green-hover: #0a7352;
   --color-green-tint: rgba(12, 138, 98, 0.12);
   --color-green-border: rgba(12, 138, 98, 0.32);
+  --color-on-image: #f4f7f5;
+  --color-map-bg: #3d4a42;
+  --color-map-banner: rgba(18, 32, 25, 0.82);
+  --color-module: #d5dfd8;
+  --color-fault-high: #c2410c;
+  --color-fault-medium: #b45309;
+  --color-fault-low: #0c8a62;
+  --color-footprint: #7dd3c0;
+  --color-search: #f4f7f5;
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: "JetBrains Mono", "SF Mono", "Fira Code", monospace;
   --ease-chiang: cubic-bezier(0.645, 0.045, 0.355, 1);
@@ -24,6 +33,7 @@
   html {
     scroll-behavior: smooth;
     color-scheme: light;
+    overflow-x: clip;
   }
   @media (prefers-reduced-motion: reduce) {
     html {
@@ -33,6 +43,7 @@
   body {
     margin: 0;
     min-height: 100vh;
+    overflow-x: clip;
     font-family: var(--font-sans);
     background: var(--color-navy);
     color: var(--color-light-slate);
@@ -80,4 +91,38 @@ body::before {
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #b7c4bc;
+}
+
+.solar-map {
+  background: var(--color-map-bg);
+  min-height: 22rem;
+}
+.solar-map .leaflet-container {
+  background: var(--color-map-bg);
+  font-family: var(--font-sans);
+  height: 100%;
+  width: 100%;
+}
+.solar-map .leaflet-control-attribution {
+  background: var(--color-map-banner);
+  color: var(--color-on-image);
+  font-size: 0.7rem;
+}
+.solar-map .leaflet-control-attribution a {
+  color: var(--color-on-image);
+}
+.solar-map .leaflet-bar a {
+  background: var(--color-light-navy);
+  color: var(--color-light-slate);
+  border-color: var(--color-navy-border);
+}
+.solar-map .leaflet-bar a:focus-visible {
+  outline: 2px solid var(--color-green);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .solar-map .leaflet-fade-anim .leaflet-tile,
+  .solar-map .leaflet-zoom-anim .leaflet-zoom-animated {
+    transition: none;
+  }
 }

@@ -20,6 +20,8 @@ import { RagOverviewPage } from '@/pages/RagOverviewPage'
 import { RagPlaygroundPage } from '@/pages/RagPlaygroundPage'
 import { RagDocsPage } from '@/pages/RagDocsPage'
 import { ChatbotOverviewPage } from '@/pages/ChatbotOverviewPage'
+import { SolarOverviewPage } from '@/pages/SolarOverviewPage'
+import { SolarPlaygroundPage } from '@/pages/SolarPlaygroundPage'
 import { ChatWidget } from '@/chat/ChatWidget'
 import { ServiceCatalogProvider } from '@/lib/services'
 
@@ -162,6 +164,16 @@ export function App() {
               </ProtectedRoute>
             }
           />
+
+          <Route
+            path="/products/solar"
+            element={
+              <Shell>
+                <SolarOverviewPage />
+              </Shell>
+            }
+          />
+          <Route path="/products/solar/playground" element={<SolarPlaygroundPage />} />
 
           {/* Backwards-compatible aliases for /whisperflow-clone */}
           <Route
