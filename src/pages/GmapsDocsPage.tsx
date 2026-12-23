@@ -213,7 +213,7 @@ export function GmapsDocsPage() {
           <p className="text-sm text-slate">
             Errors come back as JSON before the stream starts: <code className="font-mono text-green">{'{"detail": "…", "code": "…"}'}</code>
           </p>
-          <div className="overflow-x-auto rounded-2xl border border-navy-border">
+          <div className="max-w-full overflow-x-auto rounded-2xl border border-navy-border">
             <table className="w-full text-left text-xs">
               <tbody className="divide-y divide-navy-border text-slate">
                 {ERRORS.map(([code, meaning]) => (
@@ -259,7 +259,7 @@ function Endpoint({
       </div>
       <p className="text-sm leading-relaxed text-slate">{body}</p>
       {fields.length > 0 && (
-      <div className="overflow-x-auto rounded-2xl border border-navy-border">
+      <div className="max-w-full overflow-x-auto rounded-2xl border border-navy-border">
         <table className="w-full text-left text-xs">
           <thead className="border-b border-navy-border bg-light-navy text-white">
             <tr>
@@ -286,11 +286,11 @@ function Endpoint({
         <span className="text-xs font-semibold uppercase text-slate">Sample request</span>
         <CopyButton text={sample} label="Copy" />
       </div>
-      <pre className="overflow-x-auto rounded-2xl border border-navy-border bg-navy p-5 font-mono text-xs leading-relaxed text-light-slate">
+      <pre className="max-w-full overflow-x-auto rounded-2xl border border-navy-border bg-navy p-5 font-mono text-xs leading-relaxed text-light-slate">
         {sample}
       </pre>
       <span className="text-xs font-semibold uppercase text-slate">Response</span>
-      <pre className="overflow-x-auto rounded-2xl border border-navy-border bg-navy p-5 font-mono text-xs leading-relaxed text-green">
+      <pre className="max-w-full overflow-x-auto rounded-2xl border border-navy-border bg-navy p-5 font-mono text-xs leading-relaxed text-green">
         {response}
       </pre>
     </section>

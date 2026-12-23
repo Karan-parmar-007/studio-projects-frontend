@@ -559,7 +559,7 @@ export function RagPlaygroundPage() {
                 event.preventDefault()
                 void ask(question)
               }}
-              className="sticky bottom-4 flex items-end gap-2 rounded-2xl border border-navy-border bg-light-navy p-3 shadow-lg"
+              className="sticky bottom-20 flex flex-col items-stretch gap-2 rounded-2xl border border-navy-border bg-light-navy p-3 shadow-lg sm:bottom-4 sm:flex-row sm:items-end"
             >
               <label htmlFor="rag-question" className="sr-only">
                 Your question
@@ -575,7 +575,7 @@ export function RagPlaygroundPage() {
                 placeholder={
                   running ? 'Answering…' : ready ? 'Ask a question (Enter to send, Shift+Enter for a new line)' : 'Not ready to ask yet'
                 }
-                className="max-h-40 min-h-12 flex-1 resize-y rounded-xl border border-navy-border bg-navy px-3.5 py-2.5 text-sm text-white outline-none placeholder:text-slate/60 focus:border-green/50 disabled:opacity-60"
+                className="max-h-40 min-h-12 w-full min-w-0 flex-1 resize-y rounded-xl border border-navy-border bg-navy px-3.5 py-2.5 text-base text-white outline-none placeholder:text-slate/60 focus:border-green/50 disabled:opacity-60 sm:text-sm"
               />
               {running ? (
                 <button

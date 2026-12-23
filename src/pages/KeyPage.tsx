@@ -193,7 +193,7 @@ export function KeyPage() {
                   </div>
                   <CopyButton text={sampleCurl} label="Copy cURL" />
                 </div>
-                <pre className="overflow-x-auto rounded-2xl border border-navy-border bg-navy p-5 font-mono text-xs text-light-slate leading-relaxed">
+                <pre className="max-w-full overflow-x-auto rounded-2xl border border-navy-border bg-navy p-5 font-mono text-xs text-light-slate leading-relaxed">
                   {sampleCurl}
                 </pre>
               </div>
@@ -234,8 +234,8 @@ export function KeyPage() {
 
         {/* Create / Rotate Modal */}
         {showCreateModal && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
-            <div className="w-full max-w-md rounded-3xl border border-navy-border bg-[#0a1220] p-6 sm:p-7 shadow-2xl space-y-5">
+          <div className="fixed inset-0 z-50 flex items-end justify-center overflow-y-auto p-4 bg-black/80 backdrop-blur-sm sm:items-center">
+            <div className="my-auto w-full max-w-md max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-3xl border border-navy-border bg-[#0a1220] p-6 sm:p-7 shadow-2xl space-y-5">
               <div className="flex items-center justify-between border-b border-navy-border pb-3">
                 <div className="flex items-center gap-2.5">
                   <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-green/10 text-green">
@@ -271,7 +271,7 @@ export function KeyPage() {
                     onChange={(e) => setName(e.target.value)}
                     maxLength={80}
                     placeholder="e.g. Workstation Laptop"
-                    className="w-full rounded-xl border border-navy-border bg-navy px-4 py-2.5 text-xs text-white outline-none focus:border-green"
+                    className="w-full rounded-xl border border-navy-border bg-navy px-4 py-2.5 text-base text-white outline-none focus:border-green sm:text-xs"
                   />
                   <p className="text-[11px] text-slate">A friendly name to help you identify this key</p>
                 </div>
@@ -299,8 +299,8 @@ export function KeyPage() {
 
         {/* Revoke Confirmation Modal */}
         {showRevokeModal && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
-            <div className="w-full max-w-md rounded-3xl border border-red-500/40 bg-[#0a1220] p-6 sm:p-7 shadow-2xl space-y-5">
+          <div className="fixed inset-0 z-50 flex items-end justify-center overflow-y-auto p-4 bg-black/80 backdrop-blur-sm sm:items-center">
+            <div className="my-auto w-full max-w-md max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-3xl border border-red-500/40 bg-[#0a1220] p-6 sm:p-7 shadow-2xl space-y-5">
               <div className="flex items-center gap-3 text-red-400">
                 <AlertTriangle className="h-6 w-6 shrink-0" />
                 <h3 className="text-lg font-bold text-white">Revoke Studio API Key?</h3>

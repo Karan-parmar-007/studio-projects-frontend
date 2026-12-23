@@ -79,7 +79,7 @@ export function DashboardLayout({ children }: { children: ReactNode }) {
   const breadcrumbs = getBreadcrumbs()
 
   return (
-    <div className="flex min-h-screen bg-navy text-light-slate">
+    <div className="flex min-h-dvh bg-navy text-light-slate">
       {/* Mobile Top Header */}
       <header className="fixed top-0 inset-x-0 z-40 flex h-16 items-center justify-between border-b border-navy-border bg-navy/95 px-4 backdrop-blur-md md:hidden">
         <Link to="/" className="flex items-center gap-2.5">
@@ -341,7 +341,7 @@ export function DashboardLayout({ children }: { children: ReactNode }) {
       </aside>
 
       {/* Main Content Area */}
-      <div className="flex-1 md:ml-72 flex flex-col min-h-screen pt-16 md:pt-0">
+      <div className="flex min-h-dvh min-w-0 flex-1 flex-col pt-16 md:ml-72 md:pt-0">
         {/* Desktop Top Navbar Bar */}
         <header className="hidden md:flex h-16 items-center border-b border-navy-border bg-navy/80 px-8 sticky top-0 z-30">
           {/* Breadcrumb Path */}
@@ -367,7 +367,7 @@ export function DashboardLayout({ children }: { children: ReactNode }) {
         </header>
 
         {/* Page Main Content Container */}
-        <main className="flex-1 w-full px-4 py-8 sm:px-8 sm:py-10 lg:px-12">
+        <main className="w-full min-w-0 flex-1 px-4 py-8 sm:px-8 sm:py-10 lg:px-12">
           <FadeIn key={location.pathname}>{pageBody(current, projects, location.pathname, children)}</FadeIn>
         </main>
       </div>
